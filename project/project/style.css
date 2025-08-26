@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap');
+html,body{
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: rgb(9, 8, 8);
+    }
+    .car {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+    }
+    .container {
+      font-family: "Manufacturing Consent", system-ui;
+      text-align: center;
+      background-color: rgb(36, 34, 34);
+      padding: 2rem;
+      color: aliceblue;
+      border-radius: 8px;
+    }
+    .logo {
+      width: 300px;
+      object-fit: contain;
+    }
+    .bu{
+       border-radius: 5px;
+       padding: 0.2rem;
+       color: aliceblue;
+       cursor: pointer;
+       background-color: rgb(2, 27, 255);
+       border: none;
+       transition: background-color 0.3s ease-in-out;
+     padding: 5px;
+     
+       
+      
+    }
+    .bu:hover{
+        background-color: rgb(14, 14, 185);
+    }
+   .cont{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15%;
+   }
+    body {
+      margin: 0px;
+      padding: 20px;
+      background-color: black;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      color: white;
+    }
+    .hi {
+      margin-bottom: 40px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    .nav1 {
+      background-color: rgb(254, 254, 254);
+      padding: 10px;
+    }
+    .nav1 ul {
+      margin: 0px;
+      padding: 0px;
+      list-style-type: none;
+      display: flex;
+      justify-content: space-around;
+    }
+    .nav1 li {
+      display: inline;
+    }
+    .nav1 a {
+      text-decoration: none;
+      color: rgb(0, 0, 0);
+
+      padding: 5px 10px;
+      border-radius: 8px;
+      position: relative;
+    }
+    .nav1 .bu {
+      background-color: rgb(9, 29, 247);
+      border-radius: 5px;
+      color: rgb(255, 249, 249);
+      padding: 5px 10px;
+      border: none;
+      cursor: pointer;
+    }
+    .nav1 a::after {
+      content: "";
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      bottom: 0;
+      left: 0;
+      background-color: blue;
+      transform: scaleX(0);
+      transition: transform 0.3s ease-in-out;
+    }
+    .nav1 a:hover::after {
+      transform: scaleX(1);
+    }

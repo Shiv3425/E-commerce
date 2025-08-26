@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      margin: 0px;
+      padding: 20px;
+      background-color: black;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      color: white;
+    }
+    .hi {
+      margin-bottom: 40px;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    .nav1 {
+      background-color: rgb(254, 254, 254);
+      padding: 10px;
+    }
+    .nav1 ul {
+      margin: 0px;
+      padding: 0px;
+      list-style-type: none;
+      display: flex;
+      justify-content: space-around;
+    }
+    .nav1 li {
+      display: inline;
+    }
+    .nav1 a {
+      text-decoration: none;
+      color: rgb(0, 0, 0);
+
+      padding: 5px 10px;
+      border-radius: 8px;
+      position: relative;
+    }
+    .nav1 .bu {
+      background-color: rgb(9, 29, 247);
+      border-radius: 5px;
+      color: rgb(255, 249, 249);
+      padding: 5px 10px;
+      border: none;
+      cursor: pointer;
+    }
+    .nav1 a::after {
+      content: "";
+      position: absolute;
+      height: 2px;
+      width: 100%;
+      bottom: 0;
+      left: 0;
+      background-color: blue;
+      transform: scaleX(0);
+      transition: transform 0.3s ease-in-out;
+    }
+    .nav1 a:hover::after {
+      transform: scaleX(1);
+    }
+  </style>
+  <body>
+    <div class="hi">
+      <h1>Horizontal with underline effect</h1>
+      <nav class="nav1">
+        <ul>
+          <li>
+            <a href="#">Home</a>
+          </li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Products</a></li>
+          <li><button class="bu">Login</button></li>
+        </ul>
+      </nav>
+    </div>
+  </body>
+</html>
